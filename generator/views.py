@@ -1,11 +1,29 @@
-from django.template import loader
-from django.http import HttpResponse
-from django.shortcuts import render
+from django.contrib import messages
+from django.shortcuts import get_object_or_404, render
 from .models import RickRollInfo
+from .forms import RickRollForm
+from django_ratelimit.decorators import ratelimit
 
 # Create your views here.
+@ratelimit(key='ip', rate='150/h')
 def index(request):
-    objects = RickRollInfo.objects.all()
-    template = loader.get_template("generator/index.html")
-    context = {"rick_roll_objects": objects}
-    return HttpResponse(template.render(context, request))
+    form = RickRollForm(request.POST, request.FILES)
+    if request.method == 'POST' and form.is_valid():
+        form.save()
+        messages.success(request, 'Rick Roll created successfully!')
+
+    context = {
+        'form': form,
+    }
+
+    return render(request, 'generator/index.html', context)
+        
+
+# Rick roll site
+def rickRoll(request, special_code):
+    data = get_object_or_404(RickRollInfo, title=special_code)
+
+    context = {
+        'data': data
+    }
+    return render (request, 'generator/fake-link.html', context)

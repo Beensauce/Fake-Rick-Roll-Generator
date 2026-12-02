@@ -1,0 +1,23 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% comment %} Troll content {% endcomment %}
+    <meta property="og:title" content="{{ data.title }}">
+    <meta property="og:description" content="{{ data.description }}">
+    <meta property="og:type" content="website">
+    {% if data.image %}
+        <meta property="og:image" content="{{ data.image.url }}">
+    {% endif %}
+
+    <title>{{ data.title }}</title>
+</head>
+<body>
+    <video controls>
+        <source src="{% static 'video/Rick.mp4' %}">
+    </video>
+</body>
+</html>

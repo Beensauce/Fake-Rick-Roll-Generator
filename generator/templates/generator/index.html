@@ -1,5 +1,20 @@
-{% for object in rick_roll_objects %}
-    <h1>{{ object.title }}</h1>
-    <p>{{ object.description }}</p>
-    <img src="{{ object.image.url }}">
-{% endfor %}
+{% load crispy_forms_tags %}
+{% if messages %}
+    <div class="messages-container">
+        {% for message in messages %}
+        <div class="alert alert-{{ message.tags }}">
+            {{ message }}
+                <button type="button" class="close" data-dismiss="alert" aria-label="Close" onclick="this.parentElement.remove()">
+                {% comment %} Close button {% endcomment %}
+                <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        {% endfor %}
+    </div>
+{% endif %}
+
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form|crispy }}
+    <input type="submit">
+</form>
