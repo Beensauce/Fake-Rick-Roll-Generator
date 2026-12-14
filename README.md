@@ -23,7 +23,5 @@ In this episode, we fix two major production issues in our Django Rick Roll gene
 
 ![Unique Code System Diagram](/Code%20visual.png)
 
-*Replace `path/to/your/diagram.png` with the actual path to your tablet drawing (e.g., `assets/episode-4-diagram.png`).*
-
 **How it works:**
 Resizes the image to either match 630 in height, or 1200 in width. Then pastes the image in the middle of a dark canvas and saves it. 
