@@ -19,7 +19,7 @@ In this episode, we fix two major production issues in our Django Rick Roll gene
 
 ## Visual Explanation
 
-*Here is the hand-drawn diagram explaining how the unique code system works:*
+*Here is the hand-drawn diagram explaining how the code system and image transformation works:*
 
 ![Unique Code System Diagram](/Code%20visual.png)
 
