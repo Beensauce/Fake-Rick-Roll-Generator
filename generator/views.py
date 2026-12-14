@@ -1,5 +1,5 @@
 from django.contrib import messages
-from django.shortcuts import get_object_or_404, render
+from django.shortcuts import get_object_or_404, render, redirect
 from .models import RickRollInfo
 from .forms import RickRollForm
 from django_ratelimit.decorators import ratelimit
@@ -21,7 +21,7 @@ def index(request):
 
 # Rick roll site
 def rickRoll(request, special_code):
-    data = get_object_or_404(RickRollInfo, title=special_code)
+    data = get_object_or_404(RickRollInfo, code=special_code)
 
     context = {
         'data': data

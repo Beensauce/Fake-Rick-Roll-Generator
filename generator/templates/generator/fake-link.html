@@ -16,6 +16,9 @@
     <title>{{ data.title }}</title>
 </head>
 <body>
+    {% if data.custom_message %}
+        <h1>Custom message: {{ data.custom_message }}</h1>
+    {% endif %}
     <video controls>
         <source src="{% static 'video/Rick.mp4' %}">
     </video>
