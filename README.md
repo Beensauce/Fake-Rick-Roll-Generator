@@ -4,7 +4,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-beensauce.pythonanywhere.com-4CAF50?style=for-the-badge&logo=python&logoColor=white)](https://beensauce.pythonanywhere.com/)
 [![Django](https://img.shields.io/badge/Django-5.x-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
 
-> Watch the full tutorial on YouTube: [Episode 4 — Custom Save Function & Image Optimization](https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE)
+> Watch the full tutorial on YouTube: [Episode 4 — Custom Save Function & Image Optimization](https://youtu.be/i1O-aPpesZk)
 
 ---
 
