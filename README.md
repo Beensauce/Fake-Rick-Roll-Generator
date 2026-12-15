@@ -4,7 +4,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-beensauce.pythonanywhere.com-4CAF50?style=for-the-badge&logo=python&logoColor=white)](https://beensauce.pythonanywhere.com/)
 [![Django](https://img.shields.io/badge/Django-5.x-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
 
-> Watch the full tutorial on YouTube: [Episode 2 — Form and first rick roll page](https://youtu.be/YMo6cv8lf_0)
+> Watch the full tutorial on YouTube: [Episode 3 — Form and first rick roll page](https://youtu.be/YMo6cv8lf_0)
 
 ---
 
