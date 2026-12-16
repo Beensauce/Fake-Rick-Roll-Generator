@@ -40,8 +40,3 @@ class RickRollInfo(models.Model):
 
             canvas.paste(img, position)
             canvas.save(self.image.path)
-
-
-    
-    def get_relative_url(self):
-        return reverse('generated-url', args=[self.code])
